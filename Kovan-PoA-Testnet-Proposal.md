@@ -82,15 +82,15 @@ TBC
 
 ## Consortium Members and Roles
 
-Etherscan (Block Explorer Provider / PoA Validator)
-Parity Technologies (PoA Validator / Parity Client Developer)
-DigixGlobal (PoA Validator)
-Attores (PoA Validator)
-Maker / Dapphub (PoA Validator)
-OneBit / TenX (PoA Validator)
-Aurel Iancu, Prominent Miner / Contributor, Ethereum Advocate (PoA Validator)
-Melonport (PoA Validator)
-GridSingularity (PoA Validator)
+* Etherscan (Block Explorer Provider / PoA Validator)
+* Parity Technologies (PoA Validator / Parity Client Developer)
+* DigixGlobal (PoA Validator)
+* Attores (PoA Validator)
+* Maker / Dapphub (PoA Validator)
+* OneBit / TenX (PoA Validator)
+* Aurel Iancu, Prominent Miner / Contributor, Ethereum Advocate (PoA Validator)
+* Melonport (PoA Validator)
+* GridSingularity (PoA Validator)
 
 Additional consortium members could be added to provide increased trust and provide development resources for the Faucet service.
 
