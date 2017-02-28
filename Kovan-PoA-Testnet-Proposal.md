@@ -1,6 +1,4 @@
-# Proposed Proof of Authority Consortium
-
-## “Kovan” - Stable Ethereum Public Testnet, Hosted by Microsoft’s Azure
+## “Kovan” - Stable Ethereum Public Testnet
 
 25th Feb 2017
 Version 0.1
