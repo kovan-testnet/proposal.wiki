@@ -101,7 +101,7 @@ The listed PoA Validator entities will be (at least) responsible for maintaining
 * Etherscan
 * Parity: 0x00680a731CA3e4e481253188Bc57A12d27FEdaD6
 * DigixGlobal: 0x007733a1FE69CF3f2CF989F81C7b4cAc1693387A
-* Attores
+* Attores: 0x00427feae2419c15b89d1c21af10d1b6650a4d3d
 * Maker: 0x00E6d2b931F55a3f1701c7389d592a7778897879
 * OneBit
 * Aurel: 0x00e4a10650e5a6D6001C38ff8E64F97016a1645c
