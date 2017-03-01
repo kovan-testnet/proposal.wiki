@@ -5,7 +5,7 @@ Version 0.1
 
 ## Abstract
 
-The authors propose the formation of a public Proof-of-Authority (PoA) Ethereum testnet, named “Kovan”. This new testnet will be using Parity (an Ethereum client developed by Ethcore) with servers provided by Microsoft Azure to provide a stable, secure testnet environment for Ethereum developers, due to the instability of the existing Ropsten testnet.
+The authors propose the formation of a public Proof-of-Authority (PoA) Ethereum testnet, named “Kovan”. This new testnet will be using Parity (an Ethereum client developed by Ethcore) with servers provided by (TBC) to provide a stable, secure testnet environment for Ethereum developers, due to the instability of the existing Ropsten testnet.
 
 On 24th Feb 2017, Ropsten was under a denial a service attack (“spam attack”). Average block propagation time has since slowed to a crawl as a large miner has decided to deploy several zero-value high-gas transactions to spam the test network continually. The attacker’s intentions are unknown, but the result is that Ethereum developers who rely on Ropsten no longer have a stable public testing environment to deploy and test their smart contract code prior to deploying to production.
 
@@ -116,16 +116,6 @@ Aside from solving the critical stability issue of the ongoing Ropsten “spam a
 * Shorter block times, allowing for more rapid deployment, testing and iteration
 * Reduced overall maintenance costs (no cpu-intensive mining is required)
 
-## Importance of Microsoft’s services
-
-Validator nodes will be run on Azure, such that Microsoft is powering the Ethereum developer community. This increase awareness of MSFT’s cloud computing services by partnering with well known entities in this space.
-
-
-
-
-
-
-
 
 ## Consortium Company Profiles:
 
@@ -161,13 +151,11 @@ Rune - Rune.Kek@gmail.com
 
 Maker is a stablecoin platform on Ethereum that backs the dai stablecoin using a diversified portfolio of Ethereum based assets as collateral to guarantee price stability. Dai has minimal volatility against the SDR currency basket maintained by the IMF, and the holders of a special asset called MKR act as a decentralized governance body that utilizes wisdom of the crowd to manage the monetary policy and risk of the system. Dapphub is the leading development company in the Maker community, and have created several cutting edge software tools to aid in the development of the Maker platform, including Dapple and Dappsys. 
 
-
 ### OneBit by TenX
 Toby Hoenisch (CTO) - toby@getonebit.com
 Paul Kittiwongsunthorn - paul@getonebit.com
 
 Allows you to spend your blockchain assets in the real world at 32 million merchants via the merchant's existing POS infrastructure. Effectively bridging the gap between the blockchain world and real world payments. Website: link
-
 
 ### Blockchain Industries 
 Iancu Aurel  (Blockchain Consultant) - aurel@ethereum.ro
@@ -175,13 +163,11 @@ Iancu Aurel  (Blockchain Consultant) - aurel@ethereum.ro
 Aurel Iancu is a consultant for an European Blockchain Consultancy firm based in Bucharest, Romania. Being one of the early adopters and advocates for Ethereum, in 2015, he has successfully lead the operations for building and launching a 1500+ GPU mining facility, a project which is nowadays expanding on an ongoing basis.
 During the unfortunate event of the Gatecoin hack, back in May  2016, Aurel had been entrusted with the role to escrow exchange users’ funds, worth approx. 170K DGD Tokens.
 
-
 ### Melonport
 Reto Trinkler (Founder / Chairman) - rt@melonport.com
 George Hallam (Head of Business Development) - george@melonport.com
 
 Melonport is the private company building the open-source Melon Protocol. The Melon protocol is a blockchain protocol for digital asset management built on the Ethereum platform. It enables participants to set up, manage and invest in digital asset management strategies in an open, competitive and decentralised manner.
-
 
 ### GridSingularity
 Ewald Hesse - ewald@gridsingularity.com 
