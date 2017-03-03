@@ -161,7 +161,7 @@ Allows you to spend your blockchain assets in the real world at 32 million merch
 Iancu Aurel  (Blockchain Consultant) - aurel@ethereum.ro
 
 Aurel Iancu is a consultant for an European Blockchain Consultancy firm based in Bucharest, Romania. Being one of the early adopters and advocates for Ethereum, in 2015, he has successfully lead the operations for building and launching a 1500+ GPU mining facility, a project which is nowadays expanding on an ongoing basis.
-During the unfortunate event of the Gatecoin hack, back in May  2016, Aurel had been entrusted with the role to escrow exchange users’ funds, worth approx. 170K DGD Tokens.
+
 
 ### Melonport
 Reto Trinkler (Founder / Chairman) - rt@melonport.com
