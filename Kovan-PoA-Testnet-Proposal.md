@@ -68,13 +68,13 @@ Ideally, a scalable load-balanced service (such as Infura) should be used to ens
 
 ### Deployment
 
-It is critical that validators have correctly-configured PoA validation nodes running in reliable and redundant way. Microsoft’s Azure platform will be leveraged to provide this service, and redundant co-located and/or cloud service providers could be used.
+It is critical that validators have correctly-configured PoA validation nodes running in reliable and redundant way. 
 
 Various deployment options will be provided to validators:
 
 * Docker Images
 * Manual Configuration/Setup Documentation
-* Azure Marketplace “App Services”
+
 
 ### Governance
 
@@ -94,7 +94,7 @@ TBC
 
 Additional consortium members could be added to provide increased trust and provide development resources for the Faucet service.
 
-The listed PoA Validator entities will be (at least) responsible for maintaining validation nodes on Azure, and ideally with redundancy on other services to prevent critical failure if Azure is in some way compromised. There will also be to-be-determined development responsibilities from these parties with regards to providing JSON RPC nodes and the Faucet service.
+The listed PoA Validator entities will be (at least) responsible for maintaining validation nodes, and ideally with redundancy on other services. There will also be to-be-determined development responsibilities from these parties with regards to providing JSON RPC nodes and the Faucet service.
 
 ## Validator Addresses
 
@@ -138,7 +138,7 @@ EtherScan is the leading Block Explorer, Search, API and Analytics Platform for 
 Kai Cheng, Chng (CEO) - kcchng@dgx.io
 
 Digix provides a use case for the tokenisation and documentation of physical assets through its Proof of Asset (PoA) protocol. The PoA protocol utilises Ethereum and the InterPlanetary Files System (IPFS) to track an asset through its chain of custody. This allows for the open and public verification of an asset’s existence without a centralised database. Digix also offers an API allowing other applications to be built on top of our asset tokenisation service.
-They are currently under MSFT’s BizSpark Plus program
+
 
 ### Attores
 David Moskowitz (CEO) - david@attores.com
